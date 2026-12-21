@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GDCreation</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/logo/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/logo/favicon-192.png">
+  <link rel="apple-touch-icon" href="images/logo/apple-touch-icon.png">
+  <meta name="description" content="Portfolio de Guillaume, développeur informatique bientôt diplômé. Projets, compétences et contact.">
+  <meta name="theme-color" content="#fdfaf5">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Mono:wght@400;700&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css?v=16">
+</head>
+<body>
+
+  <!-- ======================== NAVIGATION ======================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">g<span>d</span><small class="logo-sub">Creation</small></a>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#cv" class="nav-cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="accueil">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          Bientôt diplômé.<br>
+          <span class="accent">Je cherche mon premier poste.</span>
+        </h1>
+        <p class="hero-lead">
+          Développement web, Python, algorithmique et autre... Disponible pour un premier poste. Ce site présente mes projets.
+        </p>
+        <div class="hero-actions">
+          <a href="#projets" class="btn btn-solid">Voir les projets</a>
+          <a href="#contact" class="btn btn-ghost">Me contacter</a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Dispo</span>
+            <span class="meta-value">Immédiatement</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Statut</span>
+            <span class="meta-value">Bientôt diplômé</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-aside">
+        <div class="hero-photo-wrap">
+          <img src="images/portrait.jpg" alt="Portrait de Guillaume" class="hero-photo">
+        </div>
+        <div class="id-card">
+          <div class="id-header">
+            <span class="id-label">Prénom & Nom</span>
+            <span class="id-value">Guillaume Dupart</span>
+          </div>
+          <div class="id-header">
+            <span class="id-label">Age</span>
+            <span class="id-value">24 ans</span>
+          </div>
+          <div class="id-header">
+            <span class="id-label">Rôle</span>
+            <span class="id-value">Développeur junior</span>
+          </div>
+          <div class="id-header">
+            <span class="id-label">Base</span>
+            <span class="id-value">France</span>
+          </div>
+        </div>
+        <div class="hero-type">
+          <span class="type-label">En ce moment :</span>
+          <span class="type-text" id="typewriter"></span><span class="type-cursor">_</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== À PROPOS ======================== -->
+  <section class="section" id="a-propos">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">À propos<span class="section-dot">.</span></h2>
+      </div>
+      <div class="about-grid about-grid--solo">
+        <div class="about-copy">
+          <p>
+            Je finis ma formation d'analyste développeur, en alternance chez
+            Teksat. Maintenant, je cherche mon premier poste.
+          </p>
+          <p>
+            À côté, je code mes propres projets. Le plus gros, c'est Kozer :
+            un site pour discuter avec des inconnus. Je publie ces projets sous
+            le nom GDCreation.
+          </p>
+          <p>
+            Vous trouverez ici mes projets perso et mes travaux d'école,
+            avec ce que j'ai fait sur chacun.
+          </p>
+          <ul class="fact-list">
+            <li><strong>Bientôt diplômé</strong> : analyste développeur (CFA INSTA)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== COMPÉTENCES ======================== -->
+  <section class="section bg-paper" id="competences">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Compétences<span class="section-dot">.</span></h2>
+      </div>
+      <div class="skills-list">
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul>
+            <li><span class="chip"></span>HTML5</li>
+            <li><span class="chip"></span>CSS3</li>
+            <li><span class="chip"></span>JavaScript</li>
+            <li><span class="chip"></span>TypeScript</li>
+            <li><span class="chip"></span>React</li>
+            <li><span class="chip"></span>Angular</li>
+            <li><span class="chip"></span>Ionic</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <ul>
+            <li><span class="chip"></span>Node.js</li>
+            <li><span class="chip"></span>Python</li>
+            <li><span class="chip"></span>Java</li>
+            <li><span class="chip"></span>Rust</li>
+            <li><span class="chip"></span>SQL</li>
+            <li><span class="chip"></span>PostgreSQL</li>
+            <li><span class="chip"></span>API REST</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Outils & Logiciels</h3>
+          <ul>
+            <li><span class="chip"></span>Git</li>
+            <li><span class="chip"></span>GitHub</li>
+            <li><span class="chip"></span>Figma</li>
+            <li><span class="chip"></span>Docker</li>
+            <li><span class="chip"></span>n8n</li>
+            <li><span class="chip"></span>Visual Studio Code</li>
+            <li><span class="chip"></span>pgAdmin</li>
+            <li><span class="chip"></span>Photoshop</li>
+            <li><span class="chip"></span>Obsidian</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Langages & Autres</h3>
+          <ul>
+            <li><span class="chip"></span>C</li>
+            <li><span class="chip"></span>Julia</li>
+            <li><span class="chip"></span>OCaml</li>
+            <li><span class="chip"></span>React Native</li>
+            <li><span class="chip"></span>Firebase</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PROJETS ======================== -->
+  <section class="section" id="projets">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Projets<span class="section-dot">.</span></h2>
+      </div>
+      <div class="projects-wrapper">
+        <button class="proj-nav proj-prev" aria-label="Projets précédents">‹</button>
+        <div class="project-grid">
+          <a href="projet.html?id=kozer" class="project-card-link">
+            <article class="project-card">
+              <img src="images/kozer/cover.jpg" alt="Kozer — page d'accueil du site de discussion" class="project-media">
+              <div class="project-body">
+                <span class="project-kicker">Site web · Déc. 2026 · GDCreation</span>
+                <h3 class="project-title">Kozer</h3>
+                <p class="project-desc">
+                  Site de discussion anonyme avec des inconnus partout en France :
+                  mise en relation par région, mini-jeux à deux en temps réel,
+                  GIF, vocaux, amis et modération.
+                </p>
+                <div class="project-tech">
+                  <span>Node.js</span>
+                  <span>WebSocket</span>
+                  <span>SQLite</span>
+                  <span>JavaScript</span>
+                </div>
+                <span class="project-link">Voir le projet →</span>
+              </div>
+            </article>
+          </a>
+          <a href="projet.html?id=tubo-meteo" class="project-card-link">
+            <article class="project-card">
+              <img src="images/tubo.jpg" alt="Tubo la Météo" class="project-media">
+              <div class="project-body">
+                <span class="project-kicker">Robotique · Oct. 2026</span>
+                <h3 class="project-title">Tubo la Météo</h3>
+                <p class="project-desc">
+                  Station météo autonome basée sur Arduino et ESP32, avec
+                  relevé de température, humidité et qualité de l'air en temps réel.
+                </p>
+                <div class="project-tech">
+                  <span>Arduino</span>
+                  <span>ESP32</span>
+                  <span>C++</span>
+                  <span>Firebase</span>
+                </div>
+                <span class="project-link">Voir le projet →</span>
+              </div>
+            </article>
+          </a>
+          <a href="projet.html?id=paint-wars" class="project-card-link">
+            <article class="project-card">
+              <img src="images/paint-wars/cover.png" alt="Paint Wars — arène du robot LittleMac" class="project-media">
+              <div class="project-body">
+                <span class="project-kicker">IA &amp; Jeux · Juin 2026</span>
+                <h3 class="project-title">Paint Wars — LittleMac</h3>
+                <p class="project-desc">
+                  Robot autonome qui colorise un maximum de cases dans une arène
+                  partagée : subsomption et algorithme génétique, testés sur 10
+                  arènes et 17 équipes.
+                </p>
+                <div class="project-tech">
+                  <span>Python</span>
+                  <span>NumPy</span>
+                  <span>Numba</span>
+                  <span>Matplotlib</span>
+                </div>
+                <span class="project-link">Voir le projet →</span>
+              </div>
+            </article>
+          </a>
+          <a href="projet.html?id=go-solutions" class="project-card-link">
+            <article class="project-card">
+              <img src="images/go_sol.png" alt="GO Solutions" class="project-media">
+              <div class="project-body">
+                <span class="project-kicker">PIM · Mai–juin 2026</span>
+                <h3 class="project-title">GO Solutions</h3>
+                <p class="project-desc">
+                  Plateforme de centralisation des informations produits avec gestion
+                  des stocks, catalogue et scan de codes-barres.
+                </p>
+                <div class="project-tech">
+                  <span>React Native</span>
+                  <span>React</span>
+                  <span>Vite</span>
+                  <span>Firebase</span>
+                </div>
+                <span class="project-link">Voir le projet →</span>
+              </div>
+            </article>
+          </a>
+          <a href="projet.html?id=tamaia" class="project-card-link">
+            <article class="project-card">
+              <img src="images/tamaia/cover.png" alt="TamaIA — application mobile de tourisme à Paris" class="project-media">
+              <div class="project-body">
+                <span class="project-kicker">IA &amp; Tourisme · Mars 2026</span>
+                <h3 class="project-title">TamaIA</h3>
+                <p class="project-desc">
+                  LLM de tourisme à Paris sous forme d'application mobile, entraîné
+                  sur des datasets et capable de répondre aux questions des utilisateurs.
+                </p>
+                <div class="project-tech">
+                  <span>Python</span>
+                  <span>PyTorch</span>
+                  <span>Llama</span>
+                  <span>React</span>
+                  <span>LoRA</span>
+                </div>
+                <span class="project-link">Voir le projet →</span>
+              </div>
+            </article>
+          </a>
+          <a href="projet.html?id=click-collect" class="project-card-link">
+            <article class="project-card">
+              <img src="images/batotibo/cover.png" alt="Bato-Tibo — application de Click & Collect" class="project-media">
+              <div class="project-body">
+                <span class="project-kicker">Refonte mobile · Nov. 2025</span>
+                <h3 class="project-title">Bato-Tibo — Click &amp; Collect</h3>
+                <p class="project-desc">
+                  Refonte graphique de l'application de Click & Collect « Bateau
+                  Thibault », renommée « Bato-Tibo », pour une entreprise de pêche
+                  normande en circuit ultra-court.
+                </p>
+                <div class="project-tech">
+                  <span>TypeScript</span>
+                  <span>Angular</span>
+                  <span>Ionic</span>
+                </div>
+                <span class="project-link">Voir le projet →</span>
+              </div>
+            </article>
+          </a>
+        </div>
+        <button class="proj-nav proj-next" aria-label="Projets suivants">›</button>
+        <div class="proj-dots" id="projDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FORMATION ======================== -->
+  <section class="section bg-paper" id="formation">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Formation<span class="section-dot">.</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-row">
+          <time class="tl-date">2025 → 2027</time>
+          <div class="tl-body">
+            <h3 class="tl-title">Mastère Architecte des Systèmes d'Information</h3>
+            <span class="tl-school">CFA INSTA — Paris — Titre RNCP niveau 7</span>
+            <p>En alternance (1 mois en formation / 3 mois en entreprise). Conception, optimisation et sécurisation d'infrastructures informatiques. Projet de fin d'études avec mémoire et soutenance.</p>
+            <details class="tl-matieres-wrap">
+              <summary class="tl-toggle"><span class="tl-open-label">Voir les matières ▾</span><span class="tl-close-label">Masquer les matières ▴</span></summary>
+              <div class="tl-matieres">
+              <ul>
+                <li>Architecture logiciel</li>
+                <li>DLP (Developpement d'un langage de Programmation)</li>
+                <li>MTR (Moteur temps réel)</li>
+                <li>ROPL (Recherche Opérationnelle et Programmation Linéaire)</li>
+                <li>PIMP (Plateforme d'information et Management)</li>
+                <li>Python & IA</li>
+                <li>Big Data</li>
+                <li>ISN (Informatique et Simulation Numérique)</li>
+                <li>Sécurité Web</li>
+                <li>Système & Réseaux</li>
+                <li>Conduite de Projet</li>
+                <li>BDO (Back Developpement Office)</li>
+                <li>--</li>
+                <li>Conduite de projet</li>
+                <li>Objets Connectés</li>
+                <li>Test unitaire & Audit de conformité</li>
+                <li>Moteur de recherche</li>
+                <li>DEVOPS</li>
+                <li>Sig Algo (Swarm Intelligence and Genetic Algorithm)</li>
+                <li>Architecture Logiciel .net</li>
+              </ul>
+            </div>
+            </details>
+          </div>
+        </div>
+        <div class="tl-row">
+          <time class="tl-date">2023 → 2025</time>
+          <div class="tl-body">
+            <h3 class="tl-title">Licence d'Informatique — Parcours monodisciplinaire</h3>
+            <span class="tl-school">Sorbonne Université — Faculté des Sciences et d'Ingénierie — Paris (Jussieu)</span>
+            <p>Licence nationale (L2-L3), Titre RNCP. Maîtrise des concepts fondamentaux de l'informatique, analyse de problèmes complexes, développement et déploiement d'applications logicielles.</p>
+            <details class="tl-matieres-wrap">
+              <summary class="tl-toggle"><span class="tl-open-label">Voir les matières ▾</span><span class="tl-close-label">Masquer les matières ▴</span></summary>
+              <div class="tl-matieres">
+              <h4 class="tl-level">L2</h4>
+              <ul>
+                <li>Informatique (Java)</li>
+                <li>Modèles pour l'Optimisation Continue et Applications</li>
+                <li>Mathématiques discrètes</li>
+                <li>Programmation Shell et initiation au système</li>
+                <li>Langage C avancé</li>
+                <li>Programmation fonctionnelle (OCaml)</li>
+                <li>Algorithmique 1</li>
+                <li>Bases de données relationnelles (SQL)</li>
+                <li>Structures de données</li>
+                <li>Logique</li>
+                <li>Projet de développement</li>
+                <li>Anglais</li>
+              </ul>
+              <h4 class="tl-level">L3</h4>
+              <ul>
+                <li>Architecture des ordinateurs</li>
+                <li>Réseaux</li>
+                <li>OIP (Orientation et Insertion Professionnelle)</li>
+                <li>Programmation concurrente</li>
+                <li>Java avancé</li>
+                <li>Anglais</li>
+              </ul>
+            </div>
+            </details>
+          </div>
+        </div>
+        <div class="tl-row">
+          <time class="tl-date">2021 → 2023</time>
+          <div class="tl-body">
+            <h3 class="tl-title">L1 Sciences Formelles</h3>
+            <span class="tl-school">Sorbonne Université — Faculté des Sciences et d'Ingénierie — Paris (Jussieu)</span>
+            <p>Première année du portail Sciences formelles, cycle d'intégration.</p>
+            <details class="tl-matieres-wrap">
+              <summary class="tl-toggle"><span class="tl-open-label">Voir les matières ▾</span><span class="tl-close-label">Masquer les matières ▴</span></summary>
+              <div class="tl-matieres">
+              <ul>
+                <li>Informatique (Python)</li>
+                <li>Sciences des données</li>
+                <li>Mathématiques 1</li>
+                <li>Informatique (Langage C)</li>
+                <li>Mathématiques 2</li>
+                <li>Électronique</li>
+                <li>Anglais</li>
+              </ul>
+            </div>
+            </details>
+          </div>
+        </div>
+        <div class="tl-row">
+          <time class="tl-date">2020 → 2021</time>
+          <div class="tl-body">
+            <h3 class="tl-title">L0 — Année préparatoire</h3>
+            <span class="tl-school">Sorbonne Université — Faculté des Sciences et d'Ingénierie — Paris (Jussieu)</span>
+            <p>Année de remise à niveau et d'orientation vers l'informatique.</p>
+            <details class="tl-matieres-wrap">
+              <summary class="tl-toggle"><span class="tl-open-label">Voir les matières ▾</span><span class="tl-close-label">Masquer les matières ▴</span></summary>
+              <div class="tl-matieres">
+              <ul>
+                <li>Mathématiques</li>
+                <li>Physique &amp; Chimie</li>
+                <li>Informatique (Python)</li>
+                <li>OIP (Orientation et Insertion Professionnelle)</li>
+                <li>ARE (Atelier de recherche encadrée)</li>
+                <li>Anglais</li>
+              </ul>
+            </div>
+            </details>
+          </div>
+        </div>
+        <div class="tl-row">
+          <time class="tl-date">2018 → 2020</time>
+          <div class="tl-body">
+            <h3 class="tl-title">Baccalauréat STI2D — Option Énergie et Environnement</h3>
+            <span class="tl-school">Lycée Rosa Parks — Montgeron</span>
+            <p>Option Énergie et Environnement.</p>
+            <details class="tl-matieres-wrap">
+              <summary class="tl-toggle"><span class="tl-open-label">Voir les matières ▾</span><span class="tl-close-label">Masquer les matières ▴</span></summary>
+              <div class="tl-matieres">
+              <ul>
+                <li>Énergie et Environnement</li>
+                <li>ETT (Enseignement Technique & Transversale)</li>
+                <li>Anglais Technique</li>
+                <li>Mathématiques</li>
+                <li>Anglais</li>
+                <li>Espagnol</li>
+                <li>Français</li>
+                <li>Histoire & Géographie</li>
+                <li>Philosophie</li>
+                <li>EPS</li>
+              </ul>
+            </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CV ======================== -->
+  <section class="section bg-paper" id="cv">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">CV<span class="section-dot">.</span></h2>
+      </div>
+      <div class="cv-block">
+        <button type="button" class="cv-page-link cv-thumb" data-cv-open aria-label="Agrandir le CV">
+          <img src="images/cv_2026.png" alt="CV de Guillaume Dupart" class="cv-page-img" width="1489" height="2106" loading="lazy">
+          <span class="cv-thumb-hint">Cliquer pour agrandir</span>
+        </button>
+        <div class="cv-actions">
+          <button type="button" class="btn btn-ghost" data-cv-open>Voir en grand</button>
+          <a href="pdf/cv_2026.pdf" download class="btn btn-solid">Télécharger le CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Contact<span class="section-dot">.</span></h2>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm">
+          <div class="field">
+            <label for="cf-name">Nom</label>
+            <input type="text" id="cf-name" name="name" placeholder="Ex: Jean Dupont" required>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="exemple@email.com" required>
+          </div>
+          <div class="field">
+            <label for="cf-subject">Sujet</label>
+            <input type="text" id="cf-subject" name="subject" placeholder="Poste, projet, question...">
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Parlez-moi de votre projet..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid" id="cf-submit">Envoyer</button>
+          <div class="form-msg" id="cf-msg"></div>
+        </form>
+        <div class="contact-figure">
+          <div class="note-card">
+            <p class="note-text">
+              Je suis à la recherche de mon premier poste.<br>
+              N'hésitez pas à m'écrire, même pour un petit projet.
+            </p>
+            <ul class="contact-links">
+              <li><a href="mailto:guillaume.dupart.pro@gmail.com">guillaume.dupart.pro@gmail.com</a></li>
+              <li><a href="https://github.com/GreyzRox" target="_blank">github.com/GreyzRox</a></li>
+              <li><a href="https://www.linkedin.com/in/guillaume-dupart/" target="_blank">linkedin.com/in/guillaume-dupart/</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV agrandi, par-dessus la page -->
+  <div class="cv-lightbox" id="cv-lightbox" role="dialog" aria-modal="true" aria-label="CV de Guillaume Dupart" hidden>
+    <button type="button" class="cv-lightbox-close" data-cv-close aria-label="Fermer">×</button>
+    <div class="cv-lightbox-inner">
+      <img src="images/cv_2026.png" alt="CV de Guillaume Dupart" width="1489" height="2106">
+    </div>
+  </div>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo-small">g<span>d</span><small class="logo-sub">Creation</small></a>
+      <p class="footer-copy">© <span id="year"></span> Guillaume DUPART — GDCreation · <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js?v=8"></script>
+</body>
+</html>
