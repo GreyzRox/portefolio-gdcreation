@@ -1566,8 +1566,10 @@ body.no-scroll { overflow: hidden; }
   .cv-thumb { width: min(250px, 70vw); }
   .cv-actions { width: 100%; flex-direction: column-reverse; gap: 10px; }
   .cv-actions .btn { width: 100%; }
-  .cv-lightbox { overflow: auto; padding: 70px 12px 24px; }
-  .cv-lightbox-inner { width: 720px; } /* assez grand pour lire : on fait glisser */
+  /* CV agrandi : la page entière tient à l'écran, on zoome avec deux doigts pour lire */
+  .cv-lightbox:not([hidden]) { display: flex; padding: 68px 10px 16px; }
+  .cv-lightbox-inner { margin: auto; }
+  .cv-lightbox-inner img { width: auto; max-width: 100%; max-height: calc(100vh - 84px); max-height: calc(100dvh - 84px); }
 
   /* ---------- Contact ---------- */
   .contact-grid { gap: 18px; }
