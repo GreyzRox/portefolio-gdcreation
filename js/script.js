@@ -85,6 +85,11 @@
       toggle.setAttribute("aria-expanded", open);
     });
 
+    // Toucher à côté du menu le ferme
+    document.addEventListener("click", (e) => {
+      if (navLinks.classList.contains("open") && !navbar.contains(e.target)) toggle.click();
+    });
+
     navLinks.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
         navLinks.classList.remove("open");
@@ -105,9 +110,17 @@
     let currentPage = 0;
     let totalPages = 1;
 
+    // Sur téléphone, une page = une carte. Sinon, une page = la largeur visible.
+    const phone = window.matchMedia('(max-width: 640px)');
+    function pageStep() {
+      const cards = projectGrid.children;
+      if (phone.matches && cards.length > 1) return cards[1].offsetLeft - cards[0].offsetLeft;
+      return projectGrid.clientWidth || 1;
+    }
+
     function updateMetrics() {
-      const containerWidth = projectGrid.clientWidth || 1;
-      totalPages = Math.ceil(projectGrid.scrollWidth / containerWidth) || 1;
+      totalPages = phone.matches ? projectGrid.children.length
+        : Math.ceil(projectGrid.scrollWidth / pageStep()) || 1;
       if (currentPage >= totalPages) currentPage = totalPages - 1;
       if (currentPage < 0) currentPage = 0;
     }
@@ -118,7 +131,7 @@
       currentPage = pageIndex;
 
       projectGrid.scrollTo({
-        left: currentPage * projectGrid.clientWidth,
+        left: currentPage * pageStep(),
         behavior: 'smooth'
       });
       updateDots();
@@ -148,15 +161,18 @@
     projPrev.addEventListener('click', scrollPrev);
 
     projectGrid.addEventListener('scroll', () => {
-      const containerWidth = projectGrid.clientWidth || 1;
-      const page = Math.round(projectGrid.scrollLeft / containerWidth);
+      const page = Math.round(projectGrid.scrollLeft / pageStep());
       if (page !== currentPage && page >= 0 && page < totalPages) {
         currentPage = page;
         updateDots();
       }
     });
 
+    // Sur téléphone, la barre d'adresse qui se cache change la hauteur : on ne réagit qu'à la largeur
+    let lastWidth = window.innerWidth;
     window.addEventListener('resize', () => {
+      if (window.innerWidth === lastWidth) return;
+      lastWidth = window.innerWidth;
       updateMetrics();
       updateDots();
       goToPage(currentPage);
@@ -169,7 +185,9 @@
     });
 
     // ---------- Auto-scroll toutes les 10 secondes ----------
+    let touched = false; // dès qu'on touche les projets, ils ne défilent plus tout seuls
     function startAutoScroll() {
+      if (touched) return;
       if (autoScrollInterval) clearInterval(autoScrollInterval);
       autoScrollInterval = setInterval(scrollNext, 10000);
     }
@@ -184,6 +202,8 @@
     projPrev.addEventListener('mouseleave', startAutoScroll);
     projNext.addEventListener('mouseenter', stopAutoScroll);
     projNext.addEventListener('mouseleave', startAutoScroll);
+
+    projectGrid.addEventListener('touchstart', () => { touched = true; stopAutoScroll(); }, { passive: true });
 
     startAutoScroll();
   }
